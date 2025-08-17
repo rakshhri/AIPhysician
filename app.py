@@ -8,8 +8,8 @@ MODEL_NAME = "meta-llama/llama-4-scout-17b-16e-instruct"
 
 # Dict of usernames and passwords for 2 users (replace with your own)
 USER_CREDENTIALS = {
-    "user1": "password1",
-    "user2": "password2"
+    "Anujgupta": "Drgupta@9977",
+    "Testdoctor": "Drtest@543"
 }
 
 GENERAL_PHYSICIAN_PROMPT = """
